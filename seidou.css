@@ -1,0 +1,19 @@
+body{
+   background-image:url(image/Gemini_Generated_Image_3dsllw3dsllw3dsl.png);
+}
+table{
+   border-width: 5px;
+   border-style: dashed;
+   border-color: brown;
+}
+td{
+   border: 2px solid red;
+}
+video{
+
+   font-weight: 100;
+}
+panda{ 
+   font-weight: 500;
+   height: 21px;
+}

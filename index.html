@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <time>calcul</time>
+    </head>
+    <body>
+        <p>veillez saisir la masse (en kg) et la taille (en m) de l'individue</p>
+        <p>masse: <input type="number" id="inputmasse" value="80"></p>
+        <p>taille:<input type="number" id="inputtaille" value="1,80"> </p>
+        <button onclick="calculDeLimc()">cliquer ici pour calculer imc </button>
+        <p id="resultats"></p>
+        <p id="interpretation"></p>
+    </body>
+
+    <script>
+        function calculDeLimc (){
+            let masse=inputmasse.value;
+            let taille=inputtaille.value;
+            let imc=masse/(taille*taille);
+            resultats.innerHTML="L'imc calculer est"+ imc +"kg/m";
+            if (imc>30){
+                interpretation.innerHTML="D'aperes l'oms l'individu souffre de l'obesite"
+            }
+            else {
+                interpretation.innerHTML="D'apres l'oms l'individu ne souffre pas de l'obesité"
+            } 
+            
+        }
+    </script>
+
+</html>
